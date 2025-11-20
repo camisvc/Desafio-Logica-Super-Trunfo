@@ -23,7 +23,7 @@ int main() {
     float pib2;
     int turistico2;
 
-        // Carta 1 (parte de armazenamento de dados)
+        // Armazenando informações da Carta 1
     
     printf("Digite o estado: ");
     scanf("%s", estado1);
@@ -59,7 +59,7 @@ int main() {
 
     printf("\n");
 
-        // Carta 2 (parte de armazenamento de dados)
+        // Armazenando informações da Carta 2
     printf("Digite o estado: ");
     scanf("%s", estado2);
 
